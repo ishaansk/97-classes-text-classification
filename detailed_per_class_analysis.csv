@@ -1,0 +1,72 @@
+Class_Name,Main_Theme,Sub_Theme,Correct_Predictions,Total_Samples,Accuracy,Accuracy_Percent,Error_Rate,Error_Rate_Percent,Sample_Size_Category
+National Alignment-Government Schemes,National Alignment,Government Schemes,16,16,1.0,100.0,0.0,0.0,Small
+Business Update-Business Performance,Business Update,Business Performance,168,179,0.9385474860335196,93.85474860335195,0.06145251396648044,6.145251396648044,Large
+Special Day-Occasion,Special Day,Occasion,23,25,0.92,92.0,0.07999999999999996,7.9999999999999964,Medium
+Work Place Culture & Environment-Job Fraud Awareness,Work Place Culture & Environment,Job Fraud Awareness,19,23,0.8260869565217391,82.6086956521739,0.17391304347826086,17.391304347826086,Medium
+Work Place Culture & Environment-Employer Branding,Work Place Culture & Environment,Employer Branding,179,220,0.8136363636363636,81.36363636363636,0.1863636363636364,18.63636363636364,Large
+Sustainability- Gender Equality,Sustainability, Gender Equality,12,15,0.8,80.0,0.19999999999999996,19.999999999999996,Small
+Business Update-Events,Business Update,Events,127,159,0.7987421383647799,79.87421383647799,0.20125786163522008,20.125786163522008,Large
+Business Update-CSR,Business Update,CSR,39,50,0.78,78.0,0.21999999999999997,21.999999999999996,Medium
+Business Update-New Product Launch,Business Update,New Product Launch,263,341,0.7712609970674487,77.12609970674487,0.22873900293255134,22.873900293255133,Large
+Work Place Culture & Environment-Company Culture,Work Place Culture & Environment,Company Culture,293,382,0.7670157068062827,76.70157068062828,0.23298429319371727,23.298429319371728,Large
+Sustainability-Clean Water and Sanitation,Sustainability,Clean Water and Sanitation,18,24,0.75,75.0,0.25,25.0,Medium
+Special Day-Festival,Special Day,Festival,11,15,0.7333333333333333,73.33333333333333,0.2666666666666667,26.66666666666667,Small
+Business Update-Awards & Recognition,Business Update,Awards & Recognition,52,72,0.7222222222222222,72.22222222222221,0.2777777777777778,27.77777777777778,Large
+Sustainability-Responsible Consumption and Production,Sustainability,Responsible Consumption and Production,152,212,0.7169811320754716,71.69811320754717,0.28301886792452835,28.301886792452834,Large
+Engagement Drive-Campaign,Engagement Drive,Campaign,15,21,0.7142857142857143,71.42857142857143,0.2857142857142857,28.57142857142857,Medium
+Sustainability-Gender Equality,Sustainability,Gender Equality,60,85,0.7058823529411765,70.58823529411765,0.2941176470588235,29.411764705882348,Large
+Sustainability-Life on Land,Sustainability,Life on Land,21,30,0.7,70.0,0.30000000000000004,30.000000000000004,Medium
+Sustainability-Zero Hunger,Sustainability,Zero Hunger,43,62,0.6935483870967742,69.35483870967742,0.30645161290322576,30.645161290322577,Large
+Sustainability-Climate Action,Sustainability,Climate Action,66,97,0.6804123711340206,68.04123711340206,0.31958762886597936,31.958762886597935,Large
+Leadership-Leadership Talk/ Speech,Leadership,Leadership Talk/ Speech,33,50,0.66,66.0,0.33999999999999997,34.0,Medium
+Business Update-Business News,Business Update,Business News,53,82,0.6463414634146342,64.63414634146342,0.35365853658536583,35.36585365853659,Large
+Sustainability-Quality Education,Sustainability,Quality Education,18,29,0.6206896551724138,62.06896551724138,0.3793103448275862,37.93103448275862,Medium
+Business Update-Collaboration,Business Update,Collaboration,8,15,0.5333333333333333,53.333333333333336,0.4666666666666667,46.666666666666664,Small
+Business Update-Digitisation & Innovation​,Business Update,Digitisation & Innovation​,18,34,0.5294117647058824,52.94117647058824,0.47058823529411764,47.05882352941176,Medium
+Sustainability-Good Health and Well Being,Sustainability,Good Health and Well Being,26,50,0.52,52.0,0.48,48.0,Medium
+Special Day-Celebration,Special Day,Celebration,13,25,0.52,52.0,0.48,48.0,Medium
+Sustainability-Affordable and Clean Energy,Sustainability,Affordable and Clean Energy,12,27,0.4444444444444444,44.44444444444444,0.5555555555555556,55.55555555555556,Medium
+Sustainability- Reduced Inequalities,Sustainability, Reduced Inequalities,9,21,0.42857142857142855,42.857142857142854,0.5714285714285714,57.14285714285714,Medium
+Sustainability-Reduced Inequality,Sustainability,Reduced Inequality,1,4,0.25,25.0,0.75,75.0,Small
+Sustainability-Decent Work and Economic Growth,Sustainability,Decent Work and Economic Growth,1,6,0.16666666666666666,16.666666666666664,0.8333333333333334,83.33333333333334,Small
+Business Update-Future of work,Business Update,Future of work,1,11,0.09090909090909091,9.090909090909092,0.9090909090909091,90.9090909090909,Small
+Sustainability-Climate Action ,Sustainability,Climate Action ,0,1,0.0,0.0,1.0,100.0,Small
+Sustainability-Decent work and economic growth,Sustainability,Decent work and economic growth,0,1,0.0,0.0,1.0,100.0,Small
+Work Place Culture & Environment-Internal Events,Work Place Culture & Environment,Internal Events,0,3,0.0,0.0,1.0,100.0,Small
+Sustainability-Equal Opportuinities ,Sustainability,Equal Opportuinities ,0,3,0.0,0.0,1.0,100.0,Small
+Sustainability-Sustainable Cities and Communities,Sustainability,Sustainable Cities and Communities,0,3,0.0,0.0,1.0,100.0,Small
+Sustainability-Gender equality,Sustainability,Gender equality,0,3,0.0,0.0,1.0,100.0,Small
+Sustainability-Good Health and Well-being,Sustainability,Good Health and Well-being,0,1,0.0,0.0,1.0,100.0,Small
+"Sustainability-Industry, Innovation and Infrastructure",Sustainability,"Industry, Innovation and Infrastructure",0,3,0.0,0.0,1.0,100.0,Small
+Sustainability-Life Below Water,Sustainability,Life Below Water,0,3,0.0,0.0,1.0,100.0,Small
+Sustainability-No Poverty,Sustainability,No Poverty,0,2,0.0,0.0,1.0,100.0,Small
+Sustainability-Partnerships to achieve the Goal,Sustainability,Partnerships to achieve the Goal,0,2,0.0,0.0,1.0,100.0,Small
+"Sustainability-Peace, Justice and Strong Institutions",Sustainability,"Peace, Justice and Strong Institutions",0,1,0.0,0.0,1.0,100.0,Small
+Sustainability-Reduced Inequalities,Sustainability,Reduced Inequalities,0,1,0.0,0.0,1.0,100.0,Small
+Sustainability-Life on land,Sustainability,Life on land,0,1,0.0,0.0,1.0,100.0,Small
+Business Update-Business news,Business Update,Business news,0,2,0.0,0.0,1.0,100.0,Small
+Sustainability- Zero Hunger,Sustainability, Zero Hunger,0,1,0.0,0.0,1.0,100.0,Small
+Engagement Drive-Contest,Engagement Drive,Contest,0,6,0.0,0.0,1.0,100.0,Small
+Business Update-Company Culture,Business Update,Company Culture,0,1,0.0,0.0,1.0,100.0,Small
+Business Update-Company Speak,Business Update,Company Speak,0,2,0.0,0.0,1.0,100.0,Small
+Business Update-Digitisation and Innovation,Business Update,Digitisation and Innovation,0,1,0.0,0.0,1.0,100.0,Small
+Business Update-Event,Business Update,Event,0,1,0.0,0.0,1.0,100.0,Small
+Business Update-Future Readiness,Business Update,Future Readiness,0,6,0.0,0.0,1.0,100.0,Small
+Business Update-Need Link,Business Update,Need Link,0,2,0.0,0.0,1.0,100.0,Small
+Business Updates-Business Performance,Business Updates,Business Performance,0,1,0.0,0.0,1.0,100.0,Small
+Business Updates-CSR,Business Updates,CSR,0,1,0.0,0.0,1.0,100.0,Small
+Business Updates-Event,Business Updates,Event,0,1,0.0,0.0,1.0,100.0,Small
+Employer Branding-Company Culture,Employer Branding,Company Culture,0,1,0.0,0.0,1.0,100.0,Small
+Engagement Drive-Events,Engagement Drive,Events,0,1,0.0,0.0,1.0,100.0,Small
+Sustainability- Responsible Consumption and Production,Sustainability, Responsible Consumption and Production,0,1,0.0,0.0,1.0,100.0,Small
+Engagement Drive-Poll,Engagement Drive,Poll,0,6,0.0,0.0,1.0,100.0,Small
+Engagement Drive-Quiz,Engagement Drive,Quiz,0,4,0.0,0.0,1.0,100.0,Small
+Engagement Drive-Quotes,Engagement Drive,Quotes,0,2,0.0,0.0,1.0,100.0,Small
+Leadership-Leadership Talk,Leadership,Leadership Talk,0,1,0.0,0.0,1.0,100.0,Small
+National Alignment-Make In India,National Alignment,Make In India,0,6,0.0,0.0,1.0,100.0,Small
+National Alignment-Part of Success Story,National Alignment,Part of Success Story,0,4,0.0,0.0,1.0,100.0,Small
+Need Link-Need Link,Need Link,Need Link,0,1,0.0,0.0,1.0,100.0,Small
+Business Update-Awards and Recognition,Business Update,Awards and Recognition,0,2,0.0,0.0,1.0,100.0,Small
+Sustainability- Climate Action,Sustainability, Climate Action,0,1,0.0,0.0,1.0,100.0,Small
+Sustainability- Quality Education,Sustainability, Quality Education,0,1,0.0,0.0,1.0,100.0,Small
+Sustainability- Decent Work and Economic Growth,Sustainability, Decent Work and Economic Growth,0,1,0.0,0.0,1.0,100.0,Small
