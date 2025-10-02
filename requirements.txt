@@ -1,0 +1,7 @@
+pandas
+openpyxl
+transformers
+datasets
+torch
+scikit-learn
+ipykernel #for ipynb or jupyter notebook implementation 
